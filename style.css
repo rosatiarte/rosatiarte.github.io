@@ -170,7 +170,7 @@ main {
 
 main:has(.gallerie) {
   max-width: 1000px;
-  padding: 55px 24px 20px;
+  padding: 55px 24px 30px;
 }
 
 main:has(.gallerie) h2 {
@@ -408,7 +408,7 @@ footer p {
   }
 
   main:has(.gallerie) {
-    padding: 35px 16px 15px;
+    padding: 35px 16px 25px;
   }
 
   main:has(.gallerie) h2 {
